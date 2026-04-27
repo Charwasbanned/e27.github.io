@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <style>
+            body{
+                justify-content: center;
+            }
+            .oneColumn{
+                height: 100px;
+                margin: 5px;
+                border-radius: 5px;
+                background-color: greenyellow;
+            }
+            .threeColumn{
+                height: 80px;
+                margin: 5px;
+                flex: 1 1 100%;
+                background-color: cornflowerblue;
+            }
+            .fourColumn{
+                height: 60px;
+                margin: 5px;
+                flex: 1 1 45%;
+                background-color: lightpink;
+            }
+            .row {
+                display: flex;
+                flex-wrap: wrap;
+            }
+
+            @media (min-width: 480px) {
+                .threeColumn{
+                    flex: 1;
+                }
+                .fourColumn{
+                    flex: 1;
+                }
+            }
+        </style>
+    </head>
+    <body>
+        <div class="oneColumn"></div>
+        <div class="row">
+            <div class="threeColumn"></div>
+            <div class="threeColumn"></div>
+            <div class="threeColumn"></div>
+        </div>
+        <div class="row">
+            <div class="fourColumn"></div>
+            <div class="fourColumn"></div>
+            <div class="fourColumn"></div>
+            <div class="fourColumn"></div>
+        </div>
+    </body>
+</html>
